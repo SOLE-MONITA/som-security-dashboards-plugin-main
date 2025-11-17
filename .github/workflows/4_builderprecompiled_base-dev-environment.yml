@@ -57,7 +57,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Step 01 - Download the plugin's source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: som/som-security-dashboards-plugin
           ref: ${{ inputs.reference }}
